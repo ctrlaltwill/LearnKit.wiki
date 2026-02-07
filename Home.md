@@ -1,4 +1,4 @@
-# Overview
+## Overview
 
 Sprout is an Obsidian plugin for writing flashcards directly inside Markdown notes and reviewing them with an FSRS-based scheduler.
 
