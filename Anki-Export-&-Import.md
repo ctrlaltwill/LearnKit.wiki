@@ -22,7 +22,7 @@ Sprout can exchange cards with Anki using .apkg packages. Use the command palett
 
 ### Notes
 
-- Image Occlusion and cloze child cards are not exported.
+- Image Occlusion cards are not exported due to a current lack of interoperability.
 - If you skip MCQ cards, they will be omitted from the package.
 
 ### Enabling FSRS in Anki after import
