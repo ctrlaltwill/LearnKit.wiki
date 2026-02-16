@@ -1,40 +1,53 @@
 # Reading View
 
-Last updated: 13/02/2026
+Last modified: 16/02/2026
 
 ## Overview
 
-Reading View controls how your flashcard blocks appear when viewing notes in Obsidian's reading mode (as opposed to source/editing mode). Sprout renders card blocks as styled card components so they look clean and readable inline with your notes.
+Reading View controls how Sprout card blocks look in Obsidian reading mode.
+
+It does not change card data. It only changes how cards are displayed while reading notes.
 
 ## What's shown in reading view
 
-In reading view, card blocks are rendered with:
+In reading mode, Sprout can show:
 
-- **Card type badge** — Shows whether it's a Basic, Cloze, MCQ, IO, or Ordered card.
-- **Question/answer fields** — Nicely formatted with proper Markdown rendering.
-- **Edit button** — Click to open the card editor without switching to source view.
-- **Groups** — Displayed as tags beneath the card.
+- Card type badge (Basic, Cloze, MCQ, IO, Ordered).
+- Formatted card fields.
+- Edit button for quick edits.
+- Group tags.
 
 ## Appearance settings
 
-You can customise how cards look in reading view in **Settings → Preview**:
+Change these in **Settings → Reading**:
 
 | Setting | Description |
 |---------|-------------|
-| **Card style** | Choose between different visual styles for how card blocks are rendered |
-| **Show card borders** | Toggle the border around card blocks |
-| **Show card type badge** | Toggle the type indicator (Basic, Cloze, etc.) |
-| **Compact mode** | Reduce spacing for a denser layout |
+| **Enable card styling** | When off, cards use native Obsidian reading view with no Sprout styling |
+| **Macro styles** | Currently available: Disabled, Flashcards, and Clean markdown. More styles are planned for a future update |
+| **Reading view fields** | Configure visible fields per macro style |
+| **Reading view colours** | Customise card colours for styles that support colour settings |
+| **Custom style CSS** | Reserved for the future Custom style (not active yet) |
+
+## Macro styles
+
+- **Disabled**: Uses native Obsidian reading rendering with Sprout card styling turned off.
+- **Flashcards**: Front/back flip cards (question on front, answer on back).
+- **Clean markdown**: Minimal, tidied markdown-style card rendering.
+
+Planned for a future release: **Classic**, **Guidebook**, and **Custom**.
+
+For details, see [[Reading View Styles]] and [[Custom Reading Styles]].
 
 ## Interaction
 
-- **Edit button** — Opens the card editor for that specific card.
-- **Cloze hints** — In reading view, cloze deletions can optionally show hints or blanks.
-- **Images** — Embedded images are rendered inline within the card.
-- **LaTeX** — Mathematical expressions are rendered using Obsidian's built-in LaTeX support.
+- **Edit button** opens the card editor for that card.
+- Cloze cards can show hints or blanks, based on your settings.
+- Embedded images render inline.
+- Math uses Obsidian LaTeX rendering.
 
 ## Tips
 
-- Reading view is useful for reviewing your card content in context alongside your notes.
-- Use it to quickly spot formatting issues or incomplete cards.
-- Click the edit button on any card to fix issues without switching to source view.
+- Use Reading View to spot formatting problems before studying.
+- If a card looks wrong, use Edit directly from the card block.
+- If a card block does not render as expected, check card syntax and run a sync.
